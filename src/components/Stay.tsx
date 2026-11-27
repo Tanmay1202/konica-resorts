@@ -102,11 +102,10 @@ export function Stay() {
         </div>
 
         {/* Room detail images */}
-        <div className="mt-24 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
           {[
             { src: IMAGES.roomBed, alt: "Plush king bed with cream leatherette headboard and navy-terracotta accents" },
             { src: IMAGES.roomSuiteEvening, alt: "Spacious guest suite with drawn floor-to-ceiling teal velvet drapes" },
-            { src: IMAGES.roomAmenities, alt: "Complimentary herbal bath amenities prepared for guests" },
           ].map((img, i) => (
             <motion.div
               key={i}
@@ -114,7 +113,7 @@ export function Stay() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7, delay: i * 0.15 }}
-              className="aspect-[16/10] overflow-hidden group"
+              className="aspect-[16/9] overflow-hidden group"
             >
               <img
                 src={img.src}
