@@ -31,7 +31,11 @@ export const IMAGES = {
   // EVENTS / CELEBRATIONS
   baraatArrival: "/new-images/Cinematic Baraat Arrival at Konica Resorts.png",
 
-  // ACCOMMODATIONS (AI Generated from previous version)
-  hotelRoom: "/images/hotel-room.jpg",
-  hotelBathroom: "/images/hotel-bathroom.jpg",
+  // ACCOMMODATIONS & ROOMS
+  roomSuite: "/new-images-2/WhatsApp Image 2026-11-27 at 13.55.01 (1).jpeg",
+  roomSuiteEvening: "/new-images-2/WhatsApp Image 2026-11-27 at 13.55.02 (1).jpeg",
+  roomBed: "/new-images-2/WhatsApp Image 2026-11-27 at 13.55.01.jpeg",
+  roomBedSunlit: "/new-images-2/WhatsApp Image 2026-11-27 at 13.55.02.jpeg",
+  roomSeating: "/new-images-2/WhatsApp Image 2026-11-27 at 13.55.02 (2).jpeg",
+  roomAmenities: "/new-images-2/WhatsApp Image 2026-11-27 at 13.55.03.jpeg",
 } as const;

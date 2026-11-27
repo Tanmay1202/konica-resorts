@@ -48,24 +48,24 @@ export function Stay() {
           >
             <div className="relative aspect-[4/3] w-full max-w-xl mx-auto lg:ml-auto overflow-hidden shadow-2xl border-l-2 border-konica-gold z-10">
               <img
-                src={IMAGES.hotelRoom}
-                alt="Luxurious hotel room at Konica Resorts"
+                src={IMAGES.roomSuite}
+                alt="Sunlit deluxe guest suite with padded headboard and seating area at Konica Resorts"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0c0c0c]/40 to-transparent" />
             </div>
             
-            {/* Offset bathroom image */}
+            {/* Offset seating vignette image */}
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.4, duration: 0.8 }}
-              className="absolute -bottom-12 -left-4 lg:-left-16 w-48 md:w-60 aspect-[3/4] overflow-hidden border-4 border-[#0c0c0c] shadow-2xl hidden sm:block z-20"
+              className="absolute -bottom-12 -left-4 lg:-left-16 w-52 md:w-64 aspect-[4/3] overflow-hidden border-4 border-[#0c0c0c] shadow-2xl hidden sm:block z-20"
             >
               <img
-                src={IMAGES.hotelBathroom}
-                alt="Elegant hotel bathroom"
+                src={IMAGES.roomSeating}
+                alt="In-room seating corner with wooden armchair and glass coffee table"
                 className="w-full h-full object-cover"
               />
             </motion.div>
@@ -99,6 +99,30 @@ export function Stay() {
               ))}
             </div>
           </motion.div>
+        </div>
+
+        {/* Room detail images */}
+        <div className="mt-24 grid grid-cols-1 md:grid-cols-3 gap-4">
+          {[
+            { src: IMAGES.roomBed, alt: "Plush king bed with cream leatherette headboard and navy-terracotta accents" },
+            { src: IMAGES.roomSuiteEvening, alt: "Spacious guest suite with drawn floor-to-ceiling teal velvet drapes" },
+            { src: IMAGES.roomAmenities, alt: "Complimentary herbal bath amenities prepared for guests" },
+          ].map((img, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7, delay: i * 0.15 }}
+              className="aspect-[16/10] overflow-hidden group"
+            >
+              <img
+                src={img.src}
+                alt={img.alt}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>

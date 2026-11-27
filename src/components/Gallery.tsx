@@ -21,6 +21,12 @@ const GALLERY_IMAGES = [
   { src: IMAGES.exteriorSunset, alt: "Konica Resorts at golden sunset", span: "col-span-2 row-span-1" },
   { src: IMAGES.buffetGoldenInterior, alt: "Golden buffet interior", span: "col-span-1 row-span-1" },
   { src: IMAGES.banquetGoldenInterior2, alt: "Grand golden hall interior", span: "col-span-1 row-span-1" },
+  { src: IMAGES.roomSuite, alt: "Sunlit deluxe guest suite with teal drapes and seating area", span: "col-span-2 row-span-1" },
+  { src: IMAGES.roomSeating, alt: "In-room lounge corner with wooden armchair and glass coffee table", span: "col-span-1 row-span-1" },
+  { src: IMAGES.roomBed, alt: "Plush king bed with padded cream headboard and navy accents", span: "col-span-1 row-span-1" },
+  { src: IMAGES.roomSuiteEvening, alt: "Guest suite interior with floor-to-ceiling teal curtains", span: "col-span-2 row-span-1" },
+  { src: IMAGES.roomBedSunlit, alt: "Morning sunlight across crisp white suite linens", span: "col-span-1 row-span-1" },
+  { src: IMAGES.roomAmenities, alt: "Complimentary herbal bath amenities in guest suite", span: "col-span-1 row-span-1" },
 ];
 
 export function Gallery() {
